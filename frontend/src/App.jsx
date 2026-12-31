@@ -13,6 +13,7 @@ function App() {
   const [targetAmount, setTargetAmount] = useState(0);
   const [targetconvertedAmount, setTargetConvertedAmount] = useState(0);
 
+  const [isFormVisible, setFormVisible] = useState(false);
 
   function convertCurrency(){
 
