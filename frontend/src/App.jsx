@@ -84,7 +84,7 @@ function App() {
             <p><span className="from">{targetTo}{targetAmount}</span> = <span className="from">{targetFrom}{targetconvertedAmount}</span></p>
           </div>
           <div className="amount">
-            <label htmlFor="target-amount">Enter Target Amount: </label>
+            <label htmlFor="target-amount">Enter Target Threshold: </label>
             <input type="number" name="target-amount" id="target-amount" value={targetAmount} onChange={e => setTargetAmount(e.target.value)} />
           </div>
           <div className="conversion-from">
@@ -94,6 +94,10 @@ function App() {
           <div className="conversion-to">
             <label htmlFor="target-to">Convert To: </label>
             <input type="search" name="to" id="target-to" value={targetTo} onChange={e => setTargetTo(e.target.value)}/>
+          </div>
+          <div className="conversion-to">
+            <label htmlFor="target-email">Send Alerts To: </label>
+            <input type="email" name="target-email" id="target-email" value={targetEmail} onChange={e => setTargetEmail(e.target.value)}/>
           </div>
             <button type="submit" onSubmit={saveTargetPreference}>Save Target</button>
             </form>
