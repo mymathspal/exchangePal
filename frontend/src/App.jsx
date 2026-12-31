@@ -11,7 +11,7 @@ function App() {
   const [targetTo, setTargetTo] = useState("");
   const [targetFrom, setTargetFrom] = useState("");
   const [targetAmount, setTargetAmount] = useState(0);
-  
+  const [targetconvertedAmount, setTargetConvertedAmount] = useState(0);
 
 
   return (
@@ -34,7 +34,10 @@ function App() {
             <label htmlFor="to">Convert To: </label>
             <input type="search" name="to" id="to" value={to} onChange={e => setTo(e.target.value)} />
           </div>
-          <div><button>Create Target</button></div>
+
+          <div>
+            <button>Create Target</button>
+            </div>
         </div>
 
         <div className="target-box">
@@ -45,7 +48,7 @@ function App() {
               <h3>Target Threshold Form</h3>
               <h4>set target and be alerted when target threshold is hit</h4>
               <div className="conversion-display">
-            <p><span className="from">{targetTo}{targetAmount}</span> = <span className="from">{targetFrom}{convertedAmount}</span></p>
+            <p><span className="from">{targetTo}{targetAmount}</span> = <span className="from">{targetFrom}{targetconvertedAmount}</span></p>
           </div>
           <div className="amount">
             <label htmlFor="target-amount">Enter Target Amount: </label>
