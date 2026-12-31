@@ -14,6 +14,27 @@ function App() {
   const [targetconvertedAmount, setTargetConvertedAmount] = useState(0);
 
 
+  function convertCurrency(){
+
+  }
+
+  function saveTargetPreference(){
+
+  }
+
+  function showDialogue(){
+
+  }
+
+  function hideDialogue(){
+
+  }
+
+  function toggleTargetDisplay(){
+
+    
+  }
+
   return (
       <main>
         <h1>currency conversion and alert system</h1>
