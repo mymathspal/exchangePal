@@ -59,11 +59,11 @@ function App() {
           </div>
           <div className="conversion-from">
             <label htmlFor="from">Convert From: </label>
-            <input type="search" name="from" id="from" value={from} onChange={e => setFrom(e.target.value)}/>
+            <input type="search" name="from" id="from" value={from} onChange={e => setFrom(e.target.value)} placeholder="British Pounds (£)"/>
           </div>
           <div className="conversion-to">
             <label htmlFor="to">Convert To: </label>
-            <input type="search" name="to" id="to" value={to} onChange={e => setTo(e.target.value)} />
+            <input type="search" name="to" id="to" value={to} onChange={e => setTo(e.target.value)} placeholder="Ghana Cedis" />
           </div>
 
           <div>
@@ -87,19 +87,19 @@ function App() {
           </div>
           <div className="amount">
             <label htmlFor="target-amount">Enter Target Threshold: </label>
-            <input type="number" name="target-amount" id="target-amount" value={targetAmount} onChange={e => setTargetAmount(e.target.value)} />
+            <input type="number" name="target-amount" id="target-amount" value={targetAmount} onChange={e => setTargetAmount(e.target.value)} placeholder="15.00"/>
           </div>
           <div className="conversion-from">
             <label htmlFor="target-from">Convert From: </label>
-            <input type="search" name="from" id="target-from" value={targetFrom} onChange={e => setTargetFrom(e.target.value)}/>
+            <input type="search" name="from" id="target-from" value={targetFrom} onChange={e => setTargetFrom(e.target.value)} placeholder="Ghana Cedis"/>
           </div>
           <div className="conversion-to">
             <label htmlFor="target-to">Convert To: </label>
-            <input type="search" name="to" id="target-to" value={targetTo} onChange={e => setTargetTo(e.target.value)}/>
+            <input type="search" name="to" id="target-to" value={targetTo} onChange={e => setTargetTo(e.target.value)} placeholder="British Pounds"/>
           </div>
           <div className="conversion-to">
             <label htmlFor="email">Send Alerts To: </label>
-            <input type="email" name="email" id="email" value={userEmail} onChange={e => setUserEmail(e.target.value)}/>
+            <input type="email" name="email" id="email" value={userEmail} onChange={e => setUserEmail(e.target.value)} placeholder="someone@email.com"/>
           </div>
             <button type="submit" onSubmit={saveTargetPreference}>Save Target</button>
             </form>
