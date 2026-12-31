@@ -1,4 +1,4 @@
-import {useState, useEffect} from "react";
+import {useState, useEffect, useRef} from "react";
 
 function App() {
 
@@ -15,6 +15,8 @@ function App() {
 
   const [isFormVisible, setFormVisible] = useState(false);
 
+  const targetFormRef = useRef(null);
+
   function convertCurrency(){
 
   }
@@ -24,7 +26,8 @@ function App() {
   }
 
   function showDialogue(){
-    
+    targetFormRef.current.showModal();
+    setFormVisible(true)
   }
 
   function hideDialogue(){
@@ -58,14 +61,14 @@ function App() {
           </div>
 
           <div>
-            <button>Create Target</button>
+            <button onClick={showDialogue}>Create Target</button>
             </div>
         </div>
 
         <div className="target-box">
           <p className="target-overview">{targetOverview}</p>
 
-          <dialog className="set-target">
+          <dialog className="set-target" ref={targetFormRef}>
             <form action="">
               <h3>Target Threshold Form</h3>
               <h4>set target and be alerted when target threshold is hit</h4>
