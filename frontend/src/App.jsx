@@ -6,6 +6,7 @@ function App() {
   const [from, setFrom] = useState("");
   const [amount, setAmount] = useState(0);
   const [convertedAmount, setConvertedAmount] = useState(0);
+
   const [targetOverview, setTargetOverview] = useState("");
   
 
@@ -20,15 +21,15 @@ function App() {
           </div>
           <div className="amount">
             <label htmlFor="amount">Enter Amount: </label>
-            <input type="number" name="amount" id="number" />
+            <input type="number" name="amount" id="amount" value={amount} onChange={e => setAmount(e.target.value)}/>
           </div>
           <div className="conversion-from">
             <label htmlFor="from">Convert From: </label>
-            <input type="search" name="from" id="from" />
+            <input type="search" name="from" id="from" value={from} onChange={e => setFrom(e.target.value)}/>
           </div>
           <div className="conversion-to">
             <label htmlFor="to">Convert To: </label>
-            <input type="search" name="to" id="to" />
+            <input type="search" name="to" id="to" value={to} onChange={e => setTo(e.target.value)} />
           </div>
         </div>
 
@@ -54,7 +55,7 @@ function App() {
             <label htmlFor="target-to">Convert To: </label>
             <input type="search" name="to" id="target-to" />
           </div>
-            <button type="submit"></button>
+            <button type="submit">Save Target</button>
             </form>
           </dialog>
 
