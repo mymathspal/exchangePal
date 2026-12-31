@@ -52,17 +52,17 @@ function App() {
           </div>
           <div className="amount">
             <label htmlFor="target-amount">Enter Target Amount: </label>
-            <input type="number" name="target amount" id="target-amount" />
+            <input type="number" name="target-amount" id="target-amount" value={targetAmount} onChange={e => setTargetAmount(e.target.value)} />
           </div>
           <div className="conversion-from">
             <label htmlFor="target-from">Convert From: </label>
-            <input type="search" name="from" id="target-from" />
+            <input type="search" name="from" id="target-from" value={targetFrom} onChange={e => setTargetFrom(e.target.value)}/>
           </div>
           <div className="conversion-to">
             <label htmlFor="target-to">Convert To: </label>
-            <input type="search" name="to" id="target-to" />
+            <input type="search" name="to" id="target-to" value={targetTo} onChange={e => setTargetTo(e.target.value)}/>
           </div>
-            <button type="submit">Save Target</button>
+            <button type="submit" onSubmit={handleTargetSave}>Save Target</button>
             </form>
           </dialog>
 
