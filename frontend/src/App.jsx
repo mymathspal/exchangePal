@@ -83,9 +83,7 @@ function App() {
             <form action="">
               <h3>Target Threshold Form</h3>
               <h4>set target and be alerted when target threshold is hit</h4>
-              <div className="conversion-display">
-            <p><span className="from">{targetTo}{targetAmount}</span> = <span className="from">{targetFrom}{targetconvertedAmount}</span></p>
-          </div>
+        
           <div className="amount">
             <label htmlFor="target-amount">Enter Target Threshold: </label>
             <input type="number" name="target-amount" id="target-amount" value={targetAmount} onChange={e => setTargetAmount(e.target.value)} placeholder="15.00" required/>
@@ -102,6 +100,7 @@ function App() {
             <label htmlFor="email">Send Alerts To: </label>
             <input type="email" name="email" id="email" value={userEmail} onChange={e => setUserEmail(e.target.value)} placeholder="someone@email.com" required/>
           </div>
+          <p className="target-summary">You will be alerted when the {targetFrom}, reaches the threshold of {targetAmount} {targetTo}</p>
             <button type="submit" onSubmit={saveTargetPreference}>Save Target</button>
             </form>
           </dialog>
