@@ -8,6 +8,9 @@ function App() {
   const [convertedAmount, setConvertedAmount] = useState(0);
 
   const [targetOverview, setTargetOverview] = useState("");
+  const [targetTo, setTargetTo] = useState("");
+  const [targetFrom, setTargetFrom] = useState("");
+  const [targetAmount, setTargetAmount] = useState(0);
   
 
 
@@ -31,6 +34,7 @@ function App() {
             <label htmlFor="to">Convert To: </label>
             <input type="search" name="to" id="to" value={to} onChange={e => setTo(e.target.value)} />
           </div>
+          <div><button>Create Target</button></div>
         </div>
 
         <div className="target-box">
