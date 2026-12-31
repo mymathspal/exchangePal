@@ -1,6 +1,14 @@
-
+import {useState, useEffect} from "react";
 
 function App() {
+
+  const [to, setTo] = useState("");
+  const [from, setFrom] = useState("");
+  const [amount, setAmount] = useState(0);
+  const [convertedAmount, setConvertedAmount] = useState(0);
+  const [targetOverview, setTargetOverview] = useState("");
+  
+
 
   return (
       <main>
@@ -8,12 +16,51 @@ function App() {
         <h2>get real-time alerts on currency market value</h2>
         <div className="conversion-box">
           <div className="conversion-display">
-            <p><span className="from">{to}{amount}</span>=<span className="from">{from}{convertedAmount}</span></p>
+            <p><span className="from">{to}{amount}</span> = <span className="from">{from}{convertedAmount}</span></p>
           </div>
-          <div className="conversion-from"></div>
-          <div className="conversion-to"></div>
+          <div className="amount">
+            <label htmlFor="amount">Enter Amount: </label>
+            <input type="number" name="amount" id="number" />
+          </div>
+          <div className="conversion-from">
+            <label htmlFor="from">Convert From: </label>
+            <input type="search" name="from" id="from" />
+          </div>
+          <div className="conversion-to">
+            <label htmlFor="to">Convert To: </label>
+            <input type="search" name="to" id="to" />
+          </div>
+        </div>
+
+        <div className="target-box">
+          <p className="target-overview">{targetOverview}</p>
+
+          <dialog className="set-target">
+            <form action="">
+              <h3>Target Threshold Form</h3>
+              <h4>set target and be alerted when target threshold is hit</h4>
+              <div className="conversion-display">
+            <p><span className="from">{targetTo}{targetAmount}</span> = <span className="from">{targetFrom}{convertedAmount}</span></p>
+          </div>
+          <div className="amount">
+            <label htmlFor="target-amount">Enter Target Amount: </label>
+            <input type="number" name="target amount" id="target-amount" />
+          </div>
+          <div className="conversion-from">
+            <label htmlFor="target-from">Convert From: </label>
+            <input type="search" name="from" id="target-from" />
+          </div>
+          <div className="conversion-to">
+            <label htmlFor="target-to">Convert To: </label>
+            <input type="search" name="to" id="target-to" />
+          </div>
+            <button type="submit"></button>
+            </form>
+          </dialog>
+
         </div>
       </main>
+
 
   );
    
