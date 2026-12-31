@@ -27,11 +27,12 @@ function App() {
 
   function showDialogue(){
     targetFormRef.current.showModal();
-    setFormVisible(true)
+    setFormVisible(true);
   }
 
   function hideDialogue(){
-
+    targetFormRef.current.close();
+    setFormVisible(false);
   }
 
   function toggleTargetDisplay(){
@@ -66,9 +67,11 @@ function App() {
         </div>
 
         <div className="target-box">
+          
           <p className="target-overview">{targetOverview}</p>
 
           <dialog className="set-target" ref={targetFormRef}>
+            <button onClick={hideDialogue}>Close</button>
             <form action="">
               <h3>Target Threshold Form</h3>
               <h4>set target and be alerted when target threshold is hit</h4>
