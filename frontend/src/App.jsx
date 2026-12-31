@@ -44,6 +44,9 @@ function App() {
       <main>
         <h1>currency conversion and alert system</h1>
         <h2>get real-time alerts on currency market value</h2>
+        <div>
+            <button onClick={showDialogue}>Create Target</button>
+        </div>
         <div className="conversion-box">
           <div className="conversion-display">
             <p><span className="from">{to}{amount}</span> = <span className="from">{from}{convertedAmount}</span></p>
@@ -62,8 +65,10 @@ function App() {
           </div>
 
           <div>
-            <button onClick={showDialogue}>Create Target</button>
-            </div>
+            <button onSubmit={convertCurrency} className="convertBtn">Convert</button>
+          </div>
+
+
         </div>
 
         <div className="target-box">
