@@ -120,4 +120,19 @@ input{
   margin: 12px;
 }
 
+.createTargetBtn, .convertBtn{
+  padding: 12px;
+  background-color: green; 
+  color: white;
+  border: none;
+  outline: 1px solid white;
+  font-weight: 700;
+  font-size: 1.15rem;
+  border-radius: 4px;
+  margin: 8px;
+}
+
+.convertBtn{
+  width: 100%;
+}
 

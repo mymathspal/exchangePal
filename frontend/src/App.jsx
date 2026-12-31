@@ -45,7 +45,7 @@ function App() {
         <h1>currency conversion and alert system</h1>
         <h2>get real-time alerts on currency market value</h2>
         <div>
-            <button onClick={showDialogue}>Create Target</button>
+            <button onClick={showDialogue} className="createTargetBtn">Create Target</button>
         </div>
         <div className="conversion-box">
           <div className="conversion-display">
