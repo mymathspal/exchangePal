@@ -13,6 +13,8 @@ function App() {
   const [targetAmount, setTargetAmount] = useState(0);
   const [targetconvertedAmount, setTargetConvertedAmount] = useState(0);
 
+  const [userEmail, setUserEmail] = useState("");
+
   const [isFormVisible, setFormVisible] = useState(false);
 
   const targetFormRef = useRef(null);
@@ -96,8 +98,8 @@ function App() {
             <input type="search" name="to" id="target-to" value={targetTo} onChange={e => setTargetTo(e.target.value)}/>
           </div>
           <div className="conversion-to">
-            <label htmlFor="target-email">Send Alerts To: </label>
-            <input type="email" name="target-email" id="target-email" value={targetEmail} onChange={e => setTargetEmail(e.target.value)}/>
+            <label htmlFor="email">Send Alerts To: </label>
+            <input type="email" name="email" id="email" value={userEmail} onChange={e => setUserEmail(e.target.value)}/>
           </div>
             <button type="submit" onSubmit={saveTargetPreference}>Save Target</button>
             </form>
