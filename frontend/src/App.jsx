@@ -23,7 +23,7 @@ function App() {
   }
 
   function showDialogue(){
-
+    
   }
 
   function hideDialogue(){
@@ -32,7 +32,7 @@ function App() {
 
   function toggleTargetDisplay(){
 
-    
+
   }
 
   return (
@@ -83,7 +83,7 @@ function App() {
             <label htmlFor="target-to">Convert To: </label>
             <input type="search" name="to" id="target-to" value={targetTo} onChange={e => setTargetTo(e.target.value)}/>
           </div>
-            <button type="submit" onSubmit={handleTargetSave}>Save Target</button>
+            <button type="submit" onSubmit={saveTargetPreference}>Save Target</button>
             </form>
           </dialog>
 
