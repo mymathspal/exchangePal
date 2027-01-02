@@ -101,7 +101,7 @@ function App() {
             <input type="email" name="email" id="email" value={userEmail} onChange={e => setUserEmail(e.target.value)} placeholder="someone@email.com" required/>
           </div>
           <p className="target-summary">You will be alerted when the {targetFrom}, reaches the threshold of {targetAmount} {targetTo}</p>
-            <button type="submit" onSubmit={saveTargetPreference}>Save Target</button>
+            <button type="submit" class="save-target-btn" onSubmit={saveTargetPreference}>Save Target</button>
             </form>
           </dialog>
 

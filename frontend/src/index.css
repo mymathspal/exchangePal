@@ -100,16 +100,17 @@ input{
 }
 
 .conversion-box{
-  border: 2px solid white;
-  padding: 24px;
-  margin: 12px;
-  border-radius: 4px;
+  /* border: .2px solid white; */
+  box-shadow: 0 3px 6px #949494;
+  padding: 30px;
+  margin: 34px;
+  border-radius: 6px;
 
 }
 
 .conversion-display{
-  border: 1px solid white;
-  padding: 24px;
+  border: .5px solid white;
+  padding: 28px;
   margin: 8px;
   font-size: 3.5rem;
 }
@@ -120,7 +121,7 @@ input{
   margin: 12px;
 }
 
-.createTargetBtn, .convertBtn{
+.createTargetBtn, .convertBtn, .save-target-btn{
   padding: 12px;
   background-color: green; 
   color: white;
@@ -129,10 +130,26 @@ input{
   font-weight: 700;
   font-size: 1.15rem;
   border-radius: 4px;
-  margin: 8px;
+  margin: 24px auto;
 }
 
-.convertBtn{
+.convertBtn, .save-target-btn{
   width: 100%;
+}
+
+.createTargetBtn, .closeBtn{
+  display: flex;
+  position: absolute;
+  top: 40px;
+  right: 28px;
+  float: right;
+  font-size: .8rem;
+  /* margin: 18px; */
+  padding: 8px;
+}
+
+dialog{
+  border: none;
+  box-shadow: 0 3px 6px #949494;
 }
 
